@@ -25,3 +25,8 @@ Quien clone el repositorio puede regenerar los datos de forma determinista ejecu
 
 **Comando de regeneración:**
 python generators/generate_tokio_club.py
+
+## Notebook vs. Script: criterios de organización
+
+* **Scripts (`.py` en `generators/`):** se usan para procesos deterministas, repetibles y automatizables —como `generators/generate_tokio_club.py` con `SEED = 44`— porque facilitan la ejecución reproducible desde terminal o pipelines, el control de cambios limpio en Git y la reutilización sin depender del orden interactivo de celdas.
+* **Notebooks (`.ipynb` en `notebooks/`):** se usan para auditoría exploratoria, validación visual y narrativa analítica —como `notebooks/survivorship_audit.ipynb`—, ya que permiten combinar explicaciones en Markdown, código, tablas y salidas visibles paso a paso para diagnosticar problemas como el *survivorship bias*.
