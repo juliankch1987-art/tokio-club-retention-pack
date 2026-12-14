@@ -1,0 +1,14 @@
+# Datos generados/pesados en data/ (se regeneran con el generador)
+data/*.csv
+
+# Secretos y credenciales locales
+.env
+
+# Caché de Python y checkpoints de Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
