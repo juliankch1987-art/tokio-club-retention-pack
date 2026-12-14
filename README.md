@@ -21,12 +21,12 @@ Los ficheros `data/*.csv` **no se versionan** en el repositorio para evitar subi
 
 Quien clone el repositorio puede regenerar los datos de forma determinista ejecutando el script generador con su semilla fija:
 
-** Semilla (`SEED`):** `44` (definida en `generators/generate_tokio_club.py`, con fecha de observación `2024-12-31`).
+**Semilla (`SEED`):** `44` (definida en `generators/generate_tokio_club.py`, con fecha de observación `2024-12-31`).
 
 **Comando de regeneración:**
 python generators/generate_tokio_club.py
 
 ## Notebook vs. Script: criterios de organización
 
-* **Scripts (`.py` en `generators/`):** se usan para procesos deterministas, repetibles y automatizables —como `generators/generate_tokio_club.py` con `SEED = 44`— porque facilitan la ejecución reproducible desde terminal o pipelines, el control de cambios limpio en Git y la reutilización sin depender del orden interactivo de celdas.
-* **Notebooks (`.ipynb` en `notebooks/`):** se usan para auditoría exploratoria, validación visual y narrativa analítica —como `notebooks/survivorship_audit.ipynb`—, ya que permiten combinar explicaciones en Markdown, código, tablas y salidas visibles paso a paso para diagnosticar problemas como el *survivorship bias*.
+**Scripts (`.py` en `generators/`):** se usan para procesos deterministas, repetibles y automatizables —como `generators/generate_tokio_club.py` con `SEED = 44`— porque facilitan la ejecución reproducible desde terminal o pipelines, el control de cambios limpio en Git y la reutilización sin depender del orden interactivo de celdas.
+**Notebooks (`.ipynb` en `notebooks/`):** se usan para auditoría exploratoria, validación visual y narrativa analítica —como `notebooks/survivorship_audit.ipynb`—, ya que permiten combinar explicaciones en Markdown, código, tablas y salidas visibles paso a paso para diagnosticar problemas como el *survivorship bias*.
